@@ -5701,6 +5701,30 @@
 		)
 		(uuid "e910f2e3-7322-4633-8a7c-811a59a94455")
 	)
+	(global_label "MCU_RESET"
+		(shape input)
+		(at 134.62 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "117101fb-ead6-47a0-b167-3334a412e8b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.3698 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "USB_D+"
 		(shape input)
 		(at 72.39 33.02 180)
@@ -5725,6 +5749,126 @@
 			)
 		)
 	)
+	(global_label "MCU_SPI_MOSI"
+		(shape input)
+		(at 134.62 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5121b19e-46bb-46da-9a7e-193805df810f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.2728 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_DRDY"
+		(shape input)
+		(at 134.62 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6094143e-2d52-4558-b7fd-13c9ce4f4eb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 147.5233 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MSU_START"
+		(shape input)
+		(at 134.62 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71cc9da4-f5c2-4fe0-a261-ff0dc9c9bdaa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.0675 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SPI_CS"
+		(shape input)
+		(at 134.62 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a13c50fa-7e26-46cc-92a6-abf955f4eb39")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.1561 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SPI_SCK"
+		(shape input)
+		(at 134.62 119.38 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6bcd887-b729-4f1a-82fe-cedcc1e27c05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 150.4261 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "USB_D-"
 		(shape input)
 		(at 72.39 27.94 180)
@@ -5746,6 +5890,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_SPI_MISO"
+		(shape input)
+		(at 134.62 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fcaffb89-4dd9-4410-8711-8942f43cae00")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.2728 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)

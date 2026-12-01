@@ -1940,6 +1940,290 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R5"
+				(at 2.54 1.2701 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1k"
+				(at 2.54 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_1_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R6"
+				(at 2.54 1.2701 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1k"
+				(at 2.54 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_2_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_2_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+2V5"
 			(power global)
 			(pin_numbers
@@ -4524,16 +4808,6 @@
 		)
 		(uuid "72a32d34-5814-4151-92c7-e8b61dc71e42")
 	)
-	(label "MCU_START"
-		(at 92.71 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72a354ed-cb1b-4368-bf7b-13e72996109f")
-	)
 	(label "IN5N"
 		(at 53.34 105.41 180)
 		(effects
@@ -4563,16 +4837,6 @@
 			(justify right bottom)
 		)
 		(uuid "80ffc370-5676-4a1e-8c86-912140994227")
-	)
-	(label "MCU_SPI_SCK"
-		(at 92.71 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "860965b1-2a2b-40be-8414-49a1f1483d0e")
 	)
 	(label "IN4P"
 		(at 179.07 104.14 0)
@@ -4644,26 +4908,6 @@
 		)
 		(uuid "9f65154c-d7ef-488d-a089-b2910c040a81")
 	)
-	(label "MCU_SPI_MISO"
-		(at 92.71 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6761799-92ad-497f-ac3b-3eb45c208e8a")
-	)
-	(label "MCU_DRDY"
-		(at 92.71 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a89ac292-8300-4061-b133-85ba1a7c92f5")
-	)
 	(label "EEG7_P"
 		(at 148.59 156.21 180)
 		(effects
@@ -4714,26 +4958,6 @@
 		)
 		(uuid "c14c9676-9718-40bb-ad25-3c35ba10d90b")
 	)
-	(label "MCU_RESET"
-		(at 92.71 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c46651c7-cb49-4dad-bd9c-e951ee9ac7a4")
-	)
-	(label "MCU_SPI_CS"
-		(at 92.71 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c503fdbc-d565-453e-ae60-d4c96b30d113")
-	)
 	(label "BIAS_OUT"
 		(at 116.84 72.39 0)
 		(effects
@@ -4753,16 +4977,6 @@
 			(justify right bottom)
 		)
 		(uuid "cf1d4ec0-be31-4d84-b029-bc03a54d47f3")
-	)
-	(label "MCU_SPI_MOSI"
-		(at 92.71 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2a6ae09-c652-4933-8095-be0c42123cd1")
 	)
 	(label "EEG4_N"
 		(at 265.43 31.75 180)
@@ -4903,6 +5117,174 @@
 			(justify right bottom)
 		)
 		(uuid "fab06422-939f-41f7-8804-4201863f2aeb")
+	)
+	(global_label "MCU_SPI_MOSI"
+		(shape input)
+		(at 92.71 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "085fc4cf-0707-4d9e-9db6-e63db903dd96")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.3628 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SPI_MISO"
+		(shape input)
+		(at 92.71 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a92da0a-55f4-41a2-b80e-9ddd66d761ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.3628 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_DRDY"
+		(shape input)
+		(at 92.71 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2baddf50-db20-44eb-9cb5-e416295c6852")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.6133 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_RESET"
+		(shape input)
+		(at 92.71 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "877a640e-9a2b-4a49-9a68-2fad44657210")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.4598 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SPI_CS"
+		(shape input)
+		(at 92.71 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91be58b4-f93a-46e9-b6a6-8536bf6686d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.2461 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_SPI_SCK"
+		(shape input)
+		(at 92.71 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98dbe7b0-bde1-464f-8eb7-4a586255048e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 108.5161 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_START"
+		(shape input)
+		(at 92.71 123.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e175bc93-ee07-4a43-bc8d-73d0fdefc4c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.218 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5583,6 +5965,7 @@
 		)
 	)
 	(symbol
+		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 161.29 73.66 90)
 		(unit 1)
@@ -5594,26 +5977,28 @@
 		(dnp no)
 		(uuid "10420e6b-f0c2-47b6-89f2-ac43b658b926")
 		(property "Reference" "R5"
-			(at 161.29 68.834 90)
+			(at 160.0199 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 161.29 71.374 90)
+		(property "Value" "1k"
+			(at 162.5599 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -5654,6 +6039,10 @@
 		)
 		(instances
 			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
+					(reference "R5")
+					(unit 1)
+				)
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
 					(reference "R5")
 					(unit 1)
@@ -13051,6 +13440,7 @@
 		)
 	)
 	(symbol
+		(lib_name "R_2")
 		(lib_id "Device:R")
 		(at 161.29 81.28 90)
 		(unit 1)
@@ -13062,26 +13452,28 @@
 		(dnp no)
 		(uuid "ec24f2a6-0e12-49ef-a8c3-b61279034fab")
 		(property "Reference" "R6"
-			(at 161.29 76.962 90)
+			(at 160.0199 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 161.29 78.994 90)
+		(property "Value" "1k"
+			(at 162.5599 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -13122,6 +13514,10 @@
 		)
 		(instances
 			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
+					(reference "R6")
+					(unit 1)
+				)
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
 					(reference "R6")
 					(unit 1)
