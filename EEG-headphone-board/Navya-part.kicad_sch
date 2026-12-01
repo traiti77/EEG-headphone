@@ -1271,6 +1271,166 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Conn_01x02_1"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J6"
+				(at 2.54 0.0001 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 2.54 -2.5399 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
@@ -1281,27 +1441,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
+			(property "Reference" "J4"
+				(at 2.54 1.2701 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "Conn_01x01"
-				(at 0 -2.54 0)
+				(at 2.54 -1.2699 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1568,27 +1730,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
+			(property "Reference" "J5"
+				(at 2.54 0.0001 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+				(at 2.54 -2.5399 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5045,7 +5209,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0325cd8e-accf-4fbc-b4cc-545c9ea0f47b")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR062"
 			(at 55.88 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5103,6 +5267,12 @@
 			(uuid "422c1990-4065-47c8-9854-1a7ae7a49661")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR046")
@@ -5123,7 +5293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03bd1b4c-f477-455c-a19d-2d9632c3cbe8")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR096"
 			(at 201.93 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5182,6 +5352,12 @@
 			(uuid "3c8cfc3e-92f8-40a0-842f-d54ce3945094")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR034")
@@ -5201,7 +5377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "064e6235-cd69-4330-853b-b6436a025b37")
-		(property "Reference" "R13"
+		(property "Reference" "R38"
 			(at 161.2749 144.6198 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5221,7 +5397,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 150.368 90)
 			(hide yes)
 			(show_name no)
@@ -5261,6 +5437,12 @@
 			(uuid "3f14822d-e4cc-4777-9d61-4673bdd98c10")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R38")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R13")
@@ -5281,7 +5463,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a2152d8-1977-4884-ac82-969169df2d91")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR072"
 			(at 78.74 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5339,6 +5521,12 @@
 			(uuid "2c68f4f8-c5de-4b80-b34d-b1bf57dcd2e8")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR044")
@@ -5358,7 +5546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a8f6e2a-6f38-4af8-9d4e-a7c664eda133")
-		(property "Reference" "R20"
+		(property "Reference" "R19"
 			(at 91.948 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5378,7 +5566,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -5418,6 +5606,12 @@
 			(uuid "34baa9f6-dc94-4e25-be4a-789f6dfbda94")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R20")
@@ -5437,7 +5631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d4340e4-5cad-49b4-8387-8c23cdab6910")
-		(property "Reference" "C7"
+		(property "Reference" "C34"
 			(at 45.466 169.926 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5651,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.53 165.4048 0)
 			(hide yes)
 			(show_name no)
@@ -5497,6 +5691,12 @@
 			(uuid "281e18ed-209e-4f10-bb7b-19b949bbcd49")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C34")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C7")
@@ -5516,7 +5716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ec88a48-38f3-43da-bcef-431c0466e587")
-		(property "Reference" "C8"
+		(property "Reference" "C38"
 			(at 113.665 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5536,7 +5736,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 107.6452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5576,6 +5776,12 @@
 			(uuid "f39d92c6-2d0a-46ac-b0bf-55d476249e91")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C38")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C8")
@@ -5596,7 +5802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fafa9c2-c486-47c2-a7da-970c9f63d49c")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR095"
 			(at 201.93 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5655,6 +5861,12 @@
 			(uuid "087b0b90-528d-4be4-8f5d-5afb6fbaf23d")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR033")
@@ -5674,7 +5886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10420e6b-f0c2-47b6-89f2-ac43b658b926")
-		(property "Reference" "R5"
+		(property "Reference" "R28"
 			(at 161.29 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5694,7 +5906,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -5734,6 +5946,12 @@
 			(uuid "6eec0061-c627-4f98-b9bd-8b57a2d3a133")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R28")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R5")
@@ -5753,7 +5971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "110079f3-7005-4fb6-abe4-b63ed8689dd1")
-		(property "Reference" "R14"
+		(property "Reference" "R39"
 			(at 161.29 151.892 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +5991,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 157.988 90)
 			(hide yes)
 			(show_name no)
@@ -5813,6 +6031,12 @@
 			(uuid "1813af35-e222-44f3-b9d3-1a967ee5a583")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R39")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R14")
@@ -5833,7 +6057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "176b2eba-b61f-4aab-8603-918ef5485bc5")
-		(property "Reference" "J9"
+		(property "Reference" "J5"
 			(at 209.55 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5855,7 +6079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 207.01 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5901,6 +6125,12 @@
 			(uuid "1aecf232-e863-41f1-91fd-99d6e8dfe093")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J9")
@@ -5920,7 +6150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "189d4375-f8b5-4404-ab29-cb06baa643f9")
-		(property "Reference" "C15"
+		(property "Reference" "C46"
 			(at 176.276 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5942,7 +6172,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5982,6 +6212,12 @@
 			(uuid "cc2c6cf9-ea72-47ca-a433-28dbe078d85f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C46")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C15")
@@ -6060,6 +6296,12 @@
 			(uuid "2e659452-676d-4cdd-b4b9-711deb9bb4a2")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG04")
@@ -6079,7 +6321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1dfce5bd-b6e1-4294-acda-344b3420149b")
-		(property "Reference" "C4"
+		(property "Reference" "C30"
 			(at 35.56 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,7 +6341,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 39.37 155.2448 0)
 			(hide yes)
 			(show_name no)
@@ -6139,6 +6381,12 @@
 			(uuid "a9844832-1d8d-4e8f-9653-dad587c13db6")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C30")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C4")
@@ -6159,7 +6407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1eaf7ff5-162c-4789-bb2f-8dda07d14323")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR084"
 			(at 118.11 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6217,6 +6465,12 @@
 			(uuid "f120ba80-951c-40c8-8bb5-d3d4a9d36e8d")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR016")
@@ -6237,7 +6491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ef47e5a-8448-4056-8196-9e7ca89640e7")
-		(property "Reference" "J10"
+		(property "Reference" "J4"
 			(at 121.92 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6259,7 +6513,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6296,6 +6550,12 @@
 			(uuid "05b57f2a-883f-41a3-bb21-e18f292ba6d6")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J10")
@@ -6316,7 +6576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20367be1-9e00-4f07-99df-0d1272188593")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR071"
 			(at 78.74 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6374,6 +6634,12 @@
 			(uuid "1ee38216-30cb-4ef7-add1-fa6eaf002de2")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR039")
@@ -6452,6 +6718,12 @@
 			(uuid "07d4f5c1-cd29-4194-9b14-2064891c4956")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG03")
@@ -6472,7 +6744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "254a92be-c1c2-47da-9f79-c47f479a9fb7")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR091"
 			(at 161.29 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6530,6 +6802,12 @@
 			(uuid "fd4c197b-2188-478d-9491-133a1960b942")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR024")
@@ -6550,7 +6828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2918b999-a4e7-4bde-a8eb-38a1e6fbdd2f")
-		(property "Reference" "C11"
+		(property "Reference" "C42"
 			(at 149.86 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6572,7 +6850,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 147.0152 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6612,6 +6890,12 @@
 			(uuid "9c2deeba-119e-447e-8376-0f65dd8ff658")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C42")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C11")
@@ -6632,7 +6916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b2514fd-d4e7-408d-9f0e-6b7241754933")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR077"
 			(at 109.22 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6691,6 +6975,12 @@
 			(uuid "72766548-339b-4991-a48a-843ec6aef878")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR014")
@@ -6710,7 +7000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c01d631-c657-460f-aeec-afdea59e90d2")
-		(property "Reference" "R19"
+		(property "Reference" "R24"
 			(at 98.044 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6730,7 +7020,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.648 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -6770,6 +7060,12 @@
 			(uuid "0ade6706-3b67-445f-b64f-392c237d753f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R19")
@@ -6789,7 +7085,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f0c3105-c445-41c5-a84a-a55ddbcfecc2")
-		(property "Reference" "R18"
+		(property "Reference" "R35"
 			(at 161.29 122.682 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6809,7 +7105,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 128.778 90)
 			(hide yes)
 			(show_name no)
@@ -6849,6 +7145,12 @@
 			(uuid "8e9112a0-2c10-4023-a92f-4d549835ca79")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R35")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R18")
@@ -6869,7 +7171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "312b5e0d-4ae9-40ed-86a9-e63358b33f2b")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR089"
 			(at 146.05 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6927,6 +7229,12 @@
 			(uuid "94c95092-e91b-43a9-b49f-984d3b603461")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR020")
@@ -6947,7 +7255,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3286c27f-a9b1-4733-8fa9-a94c91de8971")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR097"
 			(at 201.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7006,6 +7314,12 @@
 			(uuid "13f770c0-a163-4d08-ba93-3c3d3119bfa4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR035")
@@ -7025,7 +7339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32a153f3-5c5f-4205-9f80-bf77c483a59a")
-		(property "Reference" "C21"
+		(property "Reference" "C49"
 			(at 176.276 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +7361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 127 0)
 			(hide yes)
 			(show_name no)
@@ -7087,6 +7401,12 @@
 			(uuid "3de87e8b-c561-4905-bd51-ba0308156912")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C49")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C21")
@@ -7096,6 +7416,7 @@
 		)
 	)
 	(symbol
+		(lib_name "Conn_01x02_1")
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 238.76 21.59 0)
 		(unit 1)
@@ -7107,7 +7428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3be8f639-aaea-4d6d-b35c-ac7af39bcd1d")
-		(property "Reference" "J1"
+		(property "Reference" "J6"
 			(at 241.3 21.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7129,7 +7450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 238.76 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -7169,6 +7490,12 @@
 			(uuid "6463b713-362f-4a15-b780-e4a0038515f5")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J6")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J1")
@@ -7189,7 +7516,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d392aca-2b99-4638-857f-a8d20f513366")
-		(property "Reference" "J6"
+		(property "Reference" "J12"
 			(at 273.05 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7211,7 +7538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 270.51 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7251,6 +7578,12 @@
 			(uuid "6665702e-beb7-4c4e-859f-391c8601cb05")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J12")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J6")
@@ -7270,7 +7603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d56249b-4a0e-4dc3-9173-81d73f5417bb")
-		(property "Reference" "C20"
+		(property "Reference" "C50"
 			(at 176.276 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7292,7 +7625,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7332,6 +7665,12 @@
 			(uuid "28cab007-0e09-4fde-b1d2-d9069ca03195")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C50")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C20")
@@ -7352,7 +7691,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dcf8192-ddd2-43e4-8941-319ed14910e8")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR092"
 			(at 161.29 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7410,6 +7749,12 @@
 			(uuid "81ff8105-a7d4-4bf2-9983-91bf2eab2744")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR092")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR025")
@@ -7430,7 +7775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f5b06ab-8bae-4e90-a7b2-9e8dc56e1473")
-		(property "Reference" "U1"
+		(property "Reference" "U9"
 			(at 75.8033 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7679,6 +8024,12 @@
 			(uuid "fe7e64a2-60ba-4499-9eab-c8127c6bca80")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "U9")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "U1")
@@ -7698,7 +8049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42e751eb-c059-4a6b-961d-41154f548f11")
-		(property "Reference" "C18"
+		(property "Reference" "C52"
 			(at 176.276 167.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7720,7 +8071,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7760,6 +8111,12 @@
 			(uuid "8553e3c6-aa47-4fad-86fe-8af5b41df3d5")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C52")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C18")
@@ -7779,7 +8136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4310ffdd-c1ac-4534-9af1-7c7c56e8b511")
-		(property "Reference" "R2"
+		(property "Reference" "R25"
 			(at 116.84 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7799,7 +8156,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.84 135.128 90)
 			(hide yes)
 			(show_name no)
@@ -7839,6 +8196,12 @@
 			(uuid "68215d6f-4454-434d-9484-139d3d69c120")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R25")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R2")
@@ -7859,7 +8222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4929f0a6-ec06-417b-83c6-f495ff1dd6b8")
-		(property "Reference" "C12"
+		(property "Reference" "C43"
 			(at 165.1 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7881,7 +8244,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.2552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7921,6 +8284,12 @@
 			(uuid "a36b89aa-2cac-4b26-9c7d-4b8d3bd5abb3")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C43")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C12")
@@ -7941,7 +8310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e683820-6c16-4cb0-b4b4-8d8408f81060")
-		(property "Reference" "C9"
+		(property "Reference" "C40"
 			(at 121.92 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7963,7 +8332,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.0752 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8003,6 +8372,12 @@
 			(uuid "c86c1c0f-d123-40df-9e85-be24e40c8c5c")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C40")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C9")
@@ -8023,7 +8398,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "505966a5-09ef-4092-9ff8-583770b7e93d")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR058"
 			(at 29.21 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8082,6 +8457,12 @@
 			(uuid "811c2e7f-637b-4b23-8fa3-3efe44d59eae")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR013")
@@ -8101,7 +8482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "509b95a2-9716-46d4-a4c1-93e33f599dc1")
-		(property "Reference" "R10"
+		(property "Reference" "R33"
 			(at 161.29 107.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8121,7 +8502,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 113.538 90)
 			(hide yes)
 			(show_name no)
@@ -8161,6 +8542,12 @@
 			(uuid "89c80cfd-29ae-41a7-b42e-777fea8ec4e6")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R33")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R10")
@@ -8181,7 +8568,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56679ab9-8b20-479e-9563-9f0364d52b2f")
-		(property "Reference" "J3"
+		(property "Reference" "J7"
 			(at 241.3 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8203,7 +8590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 238.76 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8243,6 +8630,12 @@
 			(uuid "df3a9383-45e2-476e-80b8-e957b571e1a7")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J7")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J3")
@@ -8263,7 +8656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "567a05d1-c36d-4de2-9bd4-874b140d8f17")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 241.3 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,7 +8678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 238.76 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8325,6 +8718,12 @@
 			(uuid "0a969833-4b36-42ef-8918-06b0f1244099")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J9")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J7")
@@ -8345,7 +8744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "597dd4b4-8792-4100-9e52-b7193da69daa")
-		(property "Reference" "J2"
+		(property "Reference" "J10"
 			(at 273.05 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8367,7 +8766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 270.51 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -8407,6 +8806,12 @@
 			(uuid "d97f9a26-0e16-4479-8af6-3a911ec31759")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J10")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J2")
@@ -8427,7 +8832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b004458-6d69-4d65-ad52-1c7364ed0c78")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR059"
 			(at 33.02 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8485,6 +8890,12 @@
 			(uuid "43de9825-d7f3-4575-82a1-a70c6995b306")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR038")
@@ -8504,7 +8915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e741d57-2e14-4fc5-aa79-c376f53692f0")
-		(property "Reference" "R23"
+		(property "Reference" "R22"
 			(at 91.948 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8524,7 +8935,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 102.108 90)
 			(hide yes)
 			(show_name no)
@@ -8564,6 +8975,12 @@
 			(uuid "86570a9f-2345-4aba-9b90-f48f346b5737")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R22")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R23")
@@ -8584,7 +9001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f547a95-86e7-45bd-98b8-7e2456b7756d")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR065"
 			(at 67.31 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8642,6 +9059,12 @@
 			(uuid "a13bd816-e6dd-46c4-a68a-ff35ba05bef8")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR041")
@@ -8662,7 +9085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60055dc5-45c1-4608-a89d-d5ef77ccadf8")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR053"
 			(at 21.59 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8720,6 +9143,12 @@
 			(uuid "dd1a7db6-ea24-488f-ba0d-2a5b501e5649")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR040")
@@ -8740,7 +9169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63ce37ae-0b7a-4478-92ec-714f01b441a6")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR061"
 			(at 49.53 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8799,6 +9228,12 @@
 			(uuid "4983278f-429f-456d-a8ee-36b4fb42db96")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR012")
@@ -8819,7 +9254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6417f54b-899e-47b8-b1a2-11964e9d025c")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR090"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8877,6 +9312,12 @@
 			(uuid "ee2a800d-52bc-41cc-84f7-0702f8a7126a")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR023")
@@ -8897,7 +9338,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67430de2-eb6f-46cb-bbe8-ab4afdf56ebb")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR069"
 			(at 76.2 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8955,6 +9396,12 @@
 			(uuid "f36e2cd5-005c-49e2-bfe9-d3adf83630a8")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR06")
@@ -8975,7 +9422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67cf6cb7-197b-42d0-94da-46e6c038d902")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR070"
 			(at 76.2 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -9033,6 +9480,12 @@
 			(uuid "4c05101c-4162-4871-9b2f-03f9ff959d2d")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR05")
@@ -9052,7 +9505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "695bc43f-29e3-4d1a-a0c2-5139ef2f0db4")
-		(property "Reference" "R8"
+		(property "Reference" "R31"
 			(at 161.29 92.202 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,7 +9525,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -9112,6 +9565,12 @@
 			(uuid "dec44405-878f-47f3-823d-9ee49db17e4f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R31")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R8")
@@ -9131,7 +9590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d87359e-1ea1-4209-ba4e-7440295e0d85")
-		(property "Reference" "C1"
+		(property "Reference" "C31"
 			(at 40.64 121.158 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9151,7 +9610,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.45 126.0348 0)
 			(hide yes)
 			(show_name no)
@@ -9191,6 +9650,12 @@
 			(uuid "bdf6ad08-3388-4462-918c-634aa91f27cb")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C31")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C1")
@@ -9211,7 +9676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "737e9652-dd1a-423d-a91e-69724aac57ce")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR094"
 			(at 172.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9269,6 +9734,12 @@
 			(uuid "ae07ead6-505b-4dc5-9e50-5de1f2e4e2ae")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR027")
@@ -9289,7 +9760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74ede5cb-9ca6-41eb-9ea7-cfd9a056ee27")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR093"
 			(at 172.72 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9347,6 +9818,12 @@
 			(uuid "12049c6a-22c4-4c3b-863b-0ef5a907cf53")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR026")
@@ -9367,7 +9844,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78068d03-34b1-4949-b9d7-101cc8332fc6")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR066"
 			(at 67.31 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9425,6 +9902,12 @@
 			(uuid "56661889-a0b2-43d7-9af2-d1e9d696167a")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR043")
@@ -9445,7 +9928,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79794835-b8ab-4773-b59a-394477e1ac4a")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR075"
 			(at 99.06 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9504,6 +9987,12 @@
 			(uuid "2a895cb9-28c6-4dcf-a1d2-5b2316e0855a")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR07")
@@ -9523,7 +10012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c679268-d992-46fa-959e-5cac1f2e63da")
-		(property "Reference" "R3"
+		(property "Reference" "R26"
 			(at 161.29 53.594 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9543,7 +10032,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 60.198 90)
 			(hide yes)
 			(show_name no)
@@ -9583,6 +10072,12 @@
 			(uuid "7a40bfac-c3c6-4ac9-bfd8-6057d2a36091")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R26")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R3")
@@ -9603,7 +10098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80b71cdb-c8e1-40ce-bacf-c1a6c2889112")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR073"
 			(at 90.17 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9661,6 +10156,12 @@
 			(uuid "a0fb62ce-aa55-4b6d-8a48-482479752548")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR022")
@@ -9680,7 +10181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "818dde33-eec7-4803-9ffa-540d33cb50a0")
-		(property "Reference" "C25"
+		(property "Reference" "C35"
 			(at 74.295 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9700,7 +10201,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 68.2752 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9740,6 +10241,12 @@
 			(uuid "8baa3fe2-64f7-4d3a-92a1-a2b67ae5bba2")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C35")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C25")
@@ -9759,7 +10266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "835f9f9d-33c6-4078-bb51-7a552043b489")
-		(property "Reference" "R7"
+		(property "Reference" "R30"
 			(at 161.29 84.074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9779,7 +10286,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -9819,6 +10326,12 @@
 			(uuid "4fbb45c8-aadb-435e-a820-ac5362f96b91")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R30")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R7")
@@ -9838,7 +10351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83d9777a-ff31-4cde-b4f3-4e770bc341a3")
-		(property "Reference" "R1"
+		(property "Reference" "R23"
 			(at 96.52 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9858,7 +10371,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 132.588 90)
 			(hide yes)
 			(show_name no)
@@ -9898,6 +10411,12 @@
 			(uuid "d11ab9bc-135b-4c20-91af-26b0ae4ac820")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R23")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R1")
@@ -9918,7 +10437,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84f2db71-49a0-4028-b443-9f37c68aea3f")
-		(property "Reference" "J8"
+		(property "Reference" "J13"
 			(at 273.05 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9940,7 +10459,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 270.51 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9980,6 +10499,12 @@
 			(uuid "ffcc8d50-4900-40eb-8328-74e4ec910984")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J13")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J8")
@@ -10000,7 +10525,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "873e6ba9-fc76-45b5-aefb-9398fb3c0952")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR055"
 			(at 29.21 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10059,6 +10584,12 @@
 			(uuid "f3646175-4769-409d-af5c-54c5cb9fddf4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR030")
@@ -10137,6 +10668,12 @@
 			(uuid "3f7d41dc-70cd-4b6e-8d56-6ee6d2b9bfd1")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG02")
@@ -10157,7 +10694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bdf560f-4d81-41eb-84f1-e5dcf94d380e")
-		(property "Reference" "J4"
+		(property "Reference" "J11"
 			(at 273.05 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10179,7 +10716,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 270.51 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10219,6 +10756,12 @@
 			(uuid "2af6b419-e380-40f1-8e75-30239b9e8feb")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J11")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J4")
@@ -10239,7 +10782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "922037dc-3833-4d64-bab0-af0af7c81253")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR081"
 			(at 106.68 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10297,6 +10840,12 @@
 			(uuid "c9c752c6-808a-4c6b-a34b-f0d107e25e14")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR017")
@@ -10317,7 +10866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9784541b-182b-42cc-a01a-2f46dc59c9db")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR063"
 			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10375,6 +10924,12 @@
 			(uuid "dce01a0c-c634-483a-b60f-b1780905dfca")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR01")
@@ -10395,7 +10950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97a4a7e7-8dea-497b-8a37-fe8ade12021c")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR054"
 			(at 29.21 127 0)
 			(hide yes)
 			(show_name no)
@@ -10454,6 +11009,12 @@
 			(uuid "55d99480-f1ff-4e13-8283-3eeec3751b44")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR037")
@@ -10473,7 +11034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "996bb8a1-04cc-43b6-ae68-cd77bbcd8f54")
-		(property "Reference" "R15"
+		(property "Reference" "R36"
 			(at 161.29 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10493,7 +11054,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -10533,6 +11094,12 @@
 			(uuid "81bd1fc8-8faf-4699-a61d-372a029a80d4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R36")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R15")
@@ -10553,7 +11120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a617927-50cb-4d93-9533-1e71842a9d9c")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR076"
 			(at 99.06 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -10612,6 +11179,12 @@
 			(uuid "7495eac7-5c94-4768-afc5-a2a8ac1a842f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR010")
@@ -10632,7 +11205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9baba51f-e89b-4caa-965c-41b3b4795554")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR074"
 			(at 90.17 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10690,6 +11263,12 @@
 			(uuid "70466241-0b3f-4c2b-a826-a3b621a19e57")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR045")
@@ -10710,7 +11289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c011dae-a7d6-41eb-b30c-e02343ee02a2")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR085"
 			(at 118.11 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -10768,6 +11347,12 @@
 			(uuid "75ad4812-e867-4174-8243-2e005c33b2f4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR019")
@@ -10788,7 +11373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9ea0c5a-19e6-4ce1-ba62-d1b44bc5b5ae")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR086"
 			(at 120.65 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10847,6 +11432,12 @@
 			(uuid "18c1cb39-ba89-4c63-b963-f8f40ae594a3")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR09")
@@ -10866,7 +11457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abe0746b-ecf2-48c9-9e43-4967a333253c")
-		(property "Reference" "R16"
+		(property "Reference" "R37"
 			(at 161.29 137.922 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10886,7 +11477,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 144.018 90)
 			(hide yes)
 			(show_name no)
@@ -10926,6 +11517,12 @@
 			(uuid "347d3016-fd4b-46bd-a04f-d953453de732")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R37")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R16")
@@ -10946,7 +11543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad675743-095c-4c61-8557-c48acbc7e801")
-		(property "Reference" "C13"
+		(property "Reference" "C44"
 			(at 176.53 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10968,7 +11565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11008,6 +11605,12 @@
 			(uuid "a5c65e90-74b6-4f1a-94af-b1fe70c95172")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C44")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C13")
@@ -11027,7 +11630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adfe7f14-4b23-424f-85b7-5bd5da1cd3fb")
-		(property "Reference" "C3"
+		(property "Reference" "C32"
 			(at 41.91 130.556 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11650,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 45.72 134.9248 0)
 			(hide yes)
 			(show_name no)
@@ -11087,6 +11690,12 @@
 			(uuid "8971d537-cec4-4ba2-a701-bd138ebb01c6")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C32")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C3")
@@ -11107,7 +11716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1fea84f-7a49-4f65-b3b3-370d3abc4906")
-		(property "Reference" "C24"
+		(property "Reference" "C37"
 			(at 93.98 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11129,7 +11738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 91.1352 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11169,6 +11778,12 @@
 			(uuid "7ed2cb23-ba92-4229-ad44-032918c4f5d0")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C37")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C24")
@@ -11188,7 +11803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b37980ee-f581-4bff-acb4-a9c860b7b350")
-		(property "Reference" "R9"
+		(property "Reference" "R32"
 			(at 161.29 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11208,7 +11823,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -11248,6 +11863,12 @@
 			(uuid "5dfc2533-2765-4c18-982b-5bc3cd83f836")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R32")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R9")
@@ -11267,7 +11888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b485d3d6-7d1a-4160-8c5c-41bac8403a7e")
-		(property "Reference" "C23"
+		(property "Reference" "C36"
 			(at 85.725 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11287,7 +11908,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 79.7052 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11327,6 +11948,12 @@
 			(uuid "d3e313a6-7cc9-4ccf-8fe2-2f25699a862f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C36")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C23")
@@ -11347,7 +11974,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6e61567-577b-465d-8d34-62b586002b00")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR079"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -11406,6 +12033,12 @@
 			(uuid "c7943173-2ec6-40c0-bda0-b5ecd175fb71")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR08")
@@ -11426,7 +12059,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b756a35c-05a8-43e1-b111-ab866816bfae")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR067"
 			(at 71.12 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11484,6 +12117,12 @@
 			(uuid "16202dd8-5f24-41eb-bfc2-6fb24fc138dc")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR02")
@@ -11504,7 +12143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b87a5f82-e421-433b-8a96-6a80feb14695")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR098"
 			(at 191.77 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11563,6 +12202,12 @@
 			(uuid "46bd3bdf-54bc-4ed4-bcad-9c11f48b8d26")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR036")
@@ -11583,7 +12228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c845f5ee-26d7-4216-b3dc-2340f2a29031")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR083"
 			(at 113.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11642,6 +12287,12 @@
 			(uuid "d2bd57a7-dc1b-4306-b396-4c615c7e5a5b")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR032")
@@ -11662,7 +12313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9a37561-c045-42f4-8c32-4f60239d29ff")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR087"
 			(at 134.62 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11720,6 +12371,12 @@
 			(uuid "96ca76f0-97e6-4917-a946-7c29fd8731f2")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR087")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR011")
@@ -11739,7 +12396,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cabd07f2-272c-4718-b31e-2cd7a5f17901")
-		(property "Reference" "R21"
+		(property "Reference" "R20"
 			(at 91.948 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11759,7 +12416,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 97.028 90)
 			(hide yes)
 			(show_name no)
@@ -11799,6 +12456,12 @@
 			(uuid "9cdbff8d-b9d8-42e2-b5f5-ba6888c8cfbd")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R20")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R21")
@@ -11819,7 +12482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfb83648-d495-41da-99aa-8f5cd4842dce")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR080"
 			(at 111.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11878,6 +12541,12 @@
 			(uuid "8974394b-d1af-444d-8cc0-fa44916fd20e")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR031")
@@ -11897,7 +12566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d20553db-3f5b-458f-8000-ec26992883f2")
-		(property "Reference" "R17"
+		(property "Reference" "R34"
 			(at 161.29 115.062 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11917,7 +12586,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 121.158 90)
 			(hide yes)
 			(show_name no)
@@ -11957,6 +12626,12 @@
 			(uuid "f89c236e-3e74-4337-82e2-9efe0b793b50")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R34")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R17")
@@ -11977,7 +12652,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2ea3276-da02-4856-8daf-e62b3c8d595e")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR056"
 			(at 29.21 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12036,6 +12711,12 @@
 			(uuid "174cb4f6-7b3f-4b4f-85c8-2c9f866dbcb4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR029")
@@ -12056,7 +12737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4e6b5f0-cdf3-4097-b05b-1622c41baf9b")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR078"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12115,6 +12796,12 @@
 			(uuid "edcac451-e706-42b2-9af4-4b7315235f85")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR028")
@@ -12135,7 +12822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5f5d3e2-4e4c-4cee-9a45-a7048f18aa54")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR060"
 			(at 44.45 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12193,6 +12880,12 @@
 			(uuid "7707acd3-b27f-4c60-a0db-b06d24c58867")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR042")
@@ -12213,7 +12906,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6d2ca8c-f487-41b3-aa78-5da3b3383b29")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR088"
 			(at 134.62 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12271,6 +12964,12 @@
 			(uuid "4b33c550-36f7-4da4-8209-8ae8814f3d8f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR021")
@@ -12290,7 +12989,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7272a4f-ee55-43a8-aa2e-f51a1db4c85a")
-		(property "Reference" "R22"
+		(property "Reference" "R21"
 			(at 91.948 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12310,7 +13009,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 99.568 90)
 			(hide yes)
 			(show_name no)
@@ -12350,6 +13049,12 @@
 			(uuid "320e3667-9572-48de-b887-ab2747101f4d")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R21")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R22")
@@ -12370,7 +13075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd1d7dab-e769-44d1-8fcc-998557710f5a")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR068"
 			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12428,6 +13133,12 @@
 			(uuid "4d4d433d-72c3-4ce8-8334-cea6bc7463af")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR04")
@@ -12447,7 +13158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df4014a8-dc50-42ef-9bbb-8852c916c0c6")
-		(property "Reference" "C6"
+		(property "Reference" "C33"
 			(at 45.466 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12467,7 +13178,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.53 155.2448 0)
 			(hide yes)
 			(show_name no)
@@ -12507,6 +13218,12 @@
 			(uuid "cfcfc589-ffc9-4df2-948e-40fca9035260")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C33")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C6")
@@ -12527,7 +13244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0b244b9-7b13-4f4a-b6b3-00704fb82607")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR064"
 			(at 66.04 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -12585,6 +13302,12 @@
 			(uuid "e81cdd02-a987-41dc-a9da-2edf55809fbe")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR03")
@@ -12604,7 +13327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e528062b-dbc8-4724-b9e7-655bd85c2c69")
-		(property "Reference" "R11"
+		(property "Reference" "R40"
 			(at 161.29 159.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12624,7 +13347,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 165.608 90)
 			(hide yes)
 			(show_name no)
@@ -12664,6 +13387,12 @@
 			(uuid "63186a4b-5771-47c4-8823-c06949b54618")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R40")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R11")
@@ -12683,7 +13412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e566a8f1-34a1-4fcb-939d-00de73887af9")
-		(property "Reference" "C16"
+		(property "Reference" "C47"
 			(at 176.276 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12705,7 +13434,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -12745,6 +13474,12 @@
 			(uuid "a8689a6a-443e-4cc6-b695-e88bc247d469")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C47")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C16")
@@ -12764,7 +13499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6ece86b-aee7-4ce0-be69-2706b983418c")
-		(property "Reference" "C14"
+		(property "Reference" "C45"
 			(at 176.276 61.976 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12786,7 +13521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12826,6 +13561,12 @@
 			(uuid "493148cf-a8ae-4446-86b5-b09a1da40fa4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C45")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C14")
@@ -12845,7 +13586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb15c60a-239d-415c-a7d2-bff40873f53c")
-		(property "Reference" "R12"
+		(property "Reference" "R41"
 			(at 161.29 167.132 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12865,7 +13606,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -12905,6 +13646,12 @@
 			(uuid "6caba03a-02fa-4bc9-bb70-89cc56d70de0")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R41")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R12")
@@ -12924,7 +13671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec24f2a6-0e12-49ef-a8c3-b61279034fab")
-		(property "Reference" "R6"
+		(property "Reference" "R29"
 			(at 161.29 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12944,7 +13691,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -12984,6 +13731,12 @@
 			(uuid "c72fde93-cc10-42cc-999d-db689585c951")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R29")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R6")
@@ -13003,7 +13756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec8472f8-112c-45be-a69b-08a52ce4b8bf")
-		(property "Reference" "C19"
+		(property "Reference" "C51"
 			(at 176.276 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13025,7 +13778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13065,6 +13818,12 @@
 			(uuid "9fcdf3f5-ceb5-4cd9-b3c1-f54740325b63")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C51")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C19")
@@ -13084,7 +13843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecc21893-758a-411a-b81f-b6ab0fe7ed2a")
-		(property "Reference" "C2"
+		(property "Reference" "C29"
 			(at 32.766 152.146 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13104,7 +13863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.83 147.6248 0)
 			(hide yes)
 			(show_name no)
@@ -13144,6 +13903,12 @@
 			(uuid "d0464b80-d565-4e29-a440-f576f5df2523")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C29")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C2")
@@ -13164,7 +13929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f60dd3e1-eb39-425d-8227-edef7392b31d")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR057"
 			(at 29.21 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13223,6 +13988,12 @@
 			(uuid "ae4eaad1-7249-45db-a33e-51976d997410")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR015")
@@ -13242,7 +14013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f72f5d4b-5d2e-4438-bc4a-561f8ad6f70e")
-		(property "Reference" "C17"
+		(property "Reference" "C48"
 			(at 176.276 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,7 +14035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13304,6 +14075,12 @@
 			(uuid "096b068c-c0f0-47b6-ba95-f72597904153")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C48")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C17")
@@ -13324,7 +14101,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7f03b48-b699-4926-9a55-4011f0acee45")
-		(property "Reference" "C10"
+		(property "Reference" "C41"
 			(at 138.43 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13346,7 +14123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 135.5852 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13386,6 +14163,12 @@
 			(uuid "266e584a-0293-496f-b507-4bf46936d485")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C41")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C10")
@@ -13405,7 +14188,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8b4f069-c4a1-40f0-9b25-62ddfd0bc887")
-		(property "Reference" "C22"
+		(property "Reference" "C39"
 			(at 112.776 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13427,7 +14210,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 110.1852 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13467,6 +14250,12 @@
 			(uuid "46219b0c-20ae-4029-94d2-616e9ede90e5")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C39")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C22")
@@ -13486,7 +14275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8ba30e0-058d-45b1-879b-ca2ff5056b01")
-		(property "Reference" "C5"
+		(property "Reference" "C28"
 			(at 35.56 141.224 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13506,7 +14295,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.83 141.2748 0)
 			(hide yes)
 			(show_name no)
@@ -13546,6 +14335,12 @@
 			(uuid "fcb45536-75ea-4fe4-9649-1c73450ce1e5")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "C28")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C5")
@@ -13566,7 +14361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8cc0be8-8193-4e18-bae8-022879dac244")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR082"
 			(at 106.68 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -13624,6 +14419,12 @@
 			(uuid "c5229178-b9ca-4728-8147-02f0ca2b5927")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR018")
@@ -13643,7 +14444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8e35168-2d0e-45fe-aa0e-1eef4ffe556e")
-		(property "Reference" "R4"
+		(property "Reference" "R27"
 			(at 161.29 61.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13663,7 +14464,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.29 67.818 90)
 			(hide yes)
 			(show_name no)
@@ -13703,6 +14504,12 @@
 			(uuid "f3bff34c-52ef-4f44-bd90-b9a22e0247a4")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "R27")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R4")
@@ -13781,6 +14588,12 @@
 			(uuid "bc8f2ac7-fd6b-4bc4-9e1d-07d630b8f584")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG01")
@@ -13801,7 +14614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9e04026-dea4-4405-ab37-95a572d3aeec")
-		(property "Reference" "J5"
+		(property "Reference" "J8"
 			(at 241.3 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13823,7 +14636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 238.76 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13863,6 +14676,12 @@
 			(uuid "a60485a4-aa26-4d0f-9bf3-3e55d3afec8c")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+					(reference "J8")
+					(unit 1)
+				)
+			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J5")
@@ -13876,5 +14695,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
