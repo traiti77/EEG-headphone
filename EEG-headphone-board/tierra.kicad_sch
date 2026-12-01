@@ -6354,7 +6354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "096c56a1-0706-4a24-9be5-eb36d5ed9c53")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR046"
 			(at 212.09 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6414,7 +6414,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR010")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -6510,7 +6510,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15faccc5-55b2-4f0d-83b1-03978092f901")
-		(property "Reference" "C3"
+		(property "Reference" "C26"
 			(at 223.52 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,7 +6574,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C3")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -6592,7 +6592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16de2e45-fa60-4030-95b3-9aaf369dea69")
-		(property "Reference" "C13"
+		(property "Reference" "C25"
 			(at 220.98 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6656,7 +6656,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C13")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -6674,7 +6674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1df5f905-a115-4a07-9e78-347c79ebb440")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 180.34 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6747,7 +6747,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -6765,7 +6765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f3b5e39-68d7-4d29-b1f5-7a12f155b36c")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR033"
 			(at 83.82 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6825,7 +6825,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR016")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -6843,7 +6843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20b5abb8-1891-4038-9f27-836fec652a96")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR051"
 			(at 266.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6903,7 +6903,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR012")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -6921,7 +6921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27b0e1e2-9afe-4ec1-bdfb-9ae1adaafc84")
-		(property "Reference" "U2"
+		(property "Reference" "U5"
 			(at 139.3033 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6996,7 +6996,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U2")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -7014,7 +7014,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27ff2172-d211-47ba-b207-5fa30f781063")
-		(property "Reference" "R8"
+		(property "Reference" "R17"
 			(at 179.07 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7078,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R8")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -7096,7 +7096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d6dd646-519e-42c8-8a8e-ea5e686a6c51")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR031"
 			(at 53.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7156,7 +7156,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR03")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7174,7 +7174,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3129f2e2-5b2d-44e3-82fd-94644b105d9d")
-		(property "Reference" "C9"
+		(property "Reference" "C20"
 			(at 102.87 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7238,7 +7238,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C9")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -7255,7 +7255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39a1a4a5-3f17-4d00-ab0a-dbe6b76c0478")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 161.798 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7319,7 +7319,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -7337,7 +7337,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b498b59-d273-4df5-8574-e7466beaced3")
-		(property "Reference" "R9"
+		(property "Reference" "R16"
 			(at 171.45 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +7399,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R9")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -7417,7 +7417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3def8e2d-9439-4875-868f-0c9562ac9271")
-		(property "Reference" "C4"
+		(property "Reference" "C27"
 			(at 260.35 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,7 +7481,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C4")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -7499,7 +7499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42a9f59a-c328-45eb-b758-c2367cf5a0d4")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR035"
 			(at 91.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7559,7 +7559,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR09")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -7577,7 +7577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47758555-79c8-4652-aa65-a2c0df2927cf")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR050"
 			(at 256.54 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7637,7 +7637,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR013")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -7655,7 +7655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47d66f69-3904-476d-ad69-08ce2ac4d3f1")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR044"
 			(at 176.53 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7715,7 +7715,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR07")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -7733,7 +7733,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a5a2f88-0e2f-40d5-8818-a36336daa526")
-		(property "Reference" "C2"
+		(property "Reference" "C23"
 			(at 154.94 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7797,7 +7797,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C2")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -7897,7 +7897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55157bf7-1918-461a-a255-15caebfae942")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 66.04 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7976,7 +7976,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -7994,7 +7994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57be4bb5-91c0-4ac7-9b17-df9cfd9cc1d8")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR036"
 			(at 115.57 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8054,7 +8054,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR025")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -8072,7 +8072,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59f8f795-9b6e-4547-9515-1b51d0612df4")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR028"
 			(at 29.21 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -8127,12 +8127,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b30e7703-d356-4102-983e-1101e5d149ca")
+			(uuid "b30e7703-d356-4102-983e-1101e5d149cb")
 		)
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR054")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8149,7 +8149,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a1cbdb3-704e-4b9f-aa39-7b35dc6778ed")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 33.02 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8253,7 +8253,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8271,7 +8271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b55d7e2-55bd-4d1b-8074-80336fe8b206")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR034"
 			(at 87.63 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -8331,7 +8331,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR017")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -8350,7 +8350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6507f53d-ed18-47a1-b53e-ca757d872704")
-		(property "Reference" "R5"
+		(property "Reference" "R13"
 			(at 121.92 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8414,7 +8414,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R5")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -8432,7 +8432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6684d670-2a2d-4eac-903f-47d692673df6")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR038"
 			(at 118.11 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8492,7 +8492,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR026")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -8511,7 +8511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cafa755-999f-4670-879f-9571636c1357")
-		(property "Reference" "R1"
+		(property "Reference" "R8"
 			(at 55.88 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8575,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R1")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8593,7 +8593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f39504c-b443-42f7-a598-0d52542c5cb0")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR048"
 			(at 224.79 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8653,7 +8653,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR056")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -8671,7 +8671,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "767ab07f-0c5b-48f3-9cea-94785ed3af82")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR039"
 			(at 127 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8731,7 +8731,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR023")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -8749,7 +8749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79d02822-28ae-405f-972b-fc36d2e7b899")
-		(property "Reference" "C5"
+		(property "Reference" "C16"
 			(at 44.45 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8813,7 +8813,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C5")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -8832,7 +8832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7aeceeb5-4ad5-4f95-a67e-7d6053eaa163")
-		(property "Reference" "C1"
+		(property "Reference" "C19"
 			(at 95.25 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,7 +8896,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C1")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -8915,7 +8915,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ffafcb7-7f6a-4505-a9a4-65d2621c96f3")
-		(property "Reference" "R4"
+		(property "Reference" "R9"
 			(at 58.42 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +8977,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R4")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -8996,7 +8996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82ced552-090c-4d46-a5ed-255a6c0b007a")
-		(property "Reference" "R6"
+		(property "Reference" "R12"
 			(at 110.49 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,7 +9060,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R6")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -9078,7 +9078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9333a3ab-dc8a-4dd4-9667-73b4edc793d2")
-		(property "Reference" "C6"
+		(property "Reference" "C17"
 			(at 91.44 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +9142,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C6")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9160,7 +9160,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9376f689-b344-4fff-b7c3-a5813a72ab07")
-		(property "Reference" "U1"
+		(property "Reference" "U8"
 			(at 240.03 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9225,7 +9225,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U1")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -9243,7 +9243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93efebdb-8d8b-4c3a-9904-ff6b5b05997d")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR030"
 			(at 48.26 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9303,7 +9303,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR02")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -9321,7 +9321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97a9acf7-142d-4907-9bb9-eb3b305e4013")
-		(property "Reference" "U3"
+		(property "Reference" "U7"
 			(at 194.31 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9401,7 +9401,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U3")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -9419,7 +9419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2aadf71-579c-402f-84fc-469a8d813d4f")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR037"
 			(at 116.84 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9479,7 +9479,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR055")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -9496,7 +9496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7afc216-c2e1-4a01-a7d2-5e82969b0dff")
-		(property "Reference" "D1"
+		(property "Reference" "D3"
 			(at 108.712 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +9566,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "D1")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9584,7 +9584,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a941749f-9eee-473a-9123-bde642209cd0")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR029"
 			(at 48.26 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9644,7 +9644,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR05")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9662,7 +9662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab82986a-a0ce-4862-84d2-f500ca886f1c")
-		(property "Reference" "R2"
+		(property "Reference" "R11"
 			(at 64.77 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9726,7 +9726,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R2")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9744,7 +9744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acdf1266-94a4-4188-b7d0-642083b24357")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR032"
 			(at 62.23 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9804,7 +9804,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR04")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -9822,7 +9822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b08c82ff-ec27-496f-b876-3d5ea2edd8a0")
-		(property "Reference" "C11"
+		(property "Reference" "C22"
 			(at 153.67 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9886,7 +9886,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C11")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -9904,7 +9904,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b29445ac-b244-4168-b97f-7e5d416916cd")
-		(property "Reference" "R7"
+		(property "Reference" "R14"
 			(at 129.54 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9968,7 +9968,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R7")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9986,7 +9986,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b98683e5-f00a-477c-a7a7-da0ad3e3f5f4")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR045"
 			(at 194.31 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10046,7 +10046,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR018")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -10064,7 +10064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf7571a0-cd3f-43ba-a6e8-9b44c0bc623b")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR040"
 			(at 140.97 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10119,12 +10119,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b30e7703-d356-4102-983e-1101e5d149ca")
+			(uuid "b30e7703-d356-4102-983e-1101e5d149cc")
 		)
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR053")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -10142,7 +10142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c09dbf78-6daa-4f96-8c5f-dd37c31db51e")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR042"
 			(at 156.21 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10202,7 +10202,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR08")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -10220,7 +10220,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c292ac9c-6c7d-45ee-9a38-c82fca796d2f")
-		(property "Reference" "C12"
+		(property "Reference" "C24"
 			(at 209.55 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10284,7 +10284,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C12")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -10302,7 +10302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3129285-c1de-4df0-a7e1-21adc28a0562")
-		(property "Reference" "C10"
+		(property "Reference" "C21"
 			(at 113.03 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10366,7 +10366,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C10")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -10384,7 +10384,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c356aca5-06f4-466d-9248-3f9b93fbc824")
-		(property "Reference" "C7"
+		(property "Reference" "C15"
 			(at 36.83 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10448,7 +10448,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C7")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -10466,7 +10466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6b91ad1-591b-4719-a9bb-7604866c0217")
-		(property "Reference" "U6"
+		(property "Reference" "U4"
 			(at 121.92 53.4668 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10537,7 +10537,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U6")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -10555,7 +10555,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7d27396-b117-4e7b-9abe-ec9a995b774c")
-		(property "Reference" "U8"
+		(property "Reference" "U2"
 			(at 63.5 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10628,7 +10628,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "U8")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -10646,7 +10646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca6f987b-f686-46c5-a0e4-66431a941f72")
-		(property "Reference" "R11"
+		(property "Reference" "R18"
 			(at 269.24 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10710,7 +10710,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R11")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10728,7 +10728,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9e6e327-1d1a-4ba3-b13f-4d33ff907cd6")
-		(property "Reference" "R3"
+		(property "Reference" "R10"
 			(at 58.42 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10790,7 +10790,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R3")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -10808,7 +10808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e37f622a-9d1e-46c1-a67c-332e6b020e1b")
-		(property "Reference" "R10"
+		(property "Reference" "R15"
 			(at 161.29 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10870,7 +10870,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R10")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10888,7 +10888,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7053f32-4bc7-4960-8c2f-930d7c34456b")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR027"
 			(at 26.67 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10948,7 +10948,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR01")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10966,7 +10966,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8c4b908-f8bc-4e31-90ec-be848671522b")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR049"
 			(at 240.03 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11026,7 +11026,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR014")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -11044,7 +11044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed03347b-2ec1-46ab-97fa-6fb3d2c48903")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 270.51 43.4974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11119,7 +11119,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "D2")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -11137,7 +11137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed5819e5-d306-468b-a34b-c29b0607ddee")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR041"
 			(at 151.13 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11197,7 +11197,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR06")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -11215,7 +11215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edeba07b-e26e-440d-a9c4-64bb85cfa778")
-		(property "Reference" "C8"
+		(property "Reference" "C18"
 			(at 93.98 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11279,7 +11279,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "C8")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -11297,7 +11297,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9641c50-0847-414b-83fd-5afd7b0b133a")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR043"
 			(at 161.29 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11357,7 +11357,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR024")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -11375,7 +11375,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f985b641-3dff-459a-8852-14c08412cde5")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR047"
 			(at 219.71 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11435,7 +11435,7 @@
 		(instances
 			(project "EEG-headphone-board"
 				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "#PWR011")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
