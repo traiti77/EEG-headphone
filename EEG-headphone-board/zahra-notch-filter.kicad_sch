@@ -1461,6 +1461,12 @@
 			(uuid "e9386aa4-4701-48f2-9ad1-62daae805fa9")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R3")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R3")
@@ -1539,6 +1545,12 @@
 			(uuid "c9f46113-fa76-46a4-8f2d-d699ff30f414")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR01")
@@ -1638,6 +1650,12 @@
 			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe4751f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "U1")
+					(unit 3)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "U1")
@@ -1718,6 +1736,12 @@
 			(uuid "054bc6a5-e5bc-4337-855f-f3b6da364709")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "C3")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "C3")
@@ -1796,6 +1820,12 @@
 			(uuid "78b894bb-d26b-4f3f-919a-3719ac17f38f")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR02")
@@ -1874,6 +1904,12 @@
 			(uuid "458726cc-2093-4fbb-9417-083a314cb37e")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR05")
@@ -1954,6 +1990,12 @@
 			(uuid "e40578d2-80bb-48ea-aab7-7fedd206c008")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R2")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R2")
@@ -2029,30 +2071,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372164")
+			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372165")
 		)
 		(pin "5"
-			(uuid "8137545a-a99b-4947-8d00-847a20c62593")
+			(uuid "8137545a-a99b-4947-8d00-847a20c62594")
 		)
 		(pin "6"
-			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828af")
+			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828b0")
 		)
 		(pin "2"
-			(uuid "27bbc392-9298-4504-9ab9-c653b39d99ef")
+			(uuid "27bbc392-9298-4504-9ab9-c653b39d99f0")
 		)
 		(pin "8"
 			(uuid "57e95a3a-0446-4fe6-bdb3-5880a44958b1")
 		)
 		(pin "7"
-			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2b")
+			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2c")
 		)
 		(pin "4"
 			(uuid "746b1165-a10a-41d2-9805-2baf86d6e619")
 		)
 		(pin "3"
-			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe4751f")
+			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe47520")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "U2")
+					(unit 3)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "U2")
@@ -2135,6 +2183,12 @@
 			(uuid "7873497e-e417-4d04-b92b-49faf91a7abc")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R6")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R6")
@@ -2217,6 +2271,12 @@
 			(uuid "6d88c215-aed1-443d-87db-ced5d5679714")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R1")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R1")
@@ -2297,6 +2357,12 @@
 			(uuid "d4217c15-e78a-4eea-a898-a113b043d469")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R4")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R4")
@@ -2375,6 +2441,12 @@
 			(uuid "a705a39f-2379-4306-950d-79b413b099d8")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR03")
@@ -2455,6 +2527,12 @@
 			(uuid "f30025d2-d99c-4021-b609-afd174d635b9")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "C2")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "C2")
@@ -2532,6 +2610,12 @@
 			(uuid "a5d86cbe-b4fe-474e-9b4c-91d7fe10ed14")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR04")
@@ -2605,30 +2689,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372165")
+			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372166")
 		)
 		(pin "5"
-			(uuid "8137545a-a99b-4947-8d00-847a20c62594")
+			(uuid "8137545a-a99b-4947-8d00-847a20c62595")
 		)
 		(pin "6"
-			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828b0")
+			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828b1")
 		)
 		(pin "2"
-			(uuid "27bbc392-9298-4504-9ab9-c653b39d99f0")
+			(uuid "27bbc392-9298-4504-9ab9-c653b39d99f1")
 		)
 		(pin "8"
 			(uuid "72670bb9-c1e8-4ecb-9a26-5346f35bb226")
 		)
 		(pin "7"
-			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2c")
+			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2d")
 		)
 		(pin "4"
 			(uuid "125ac6b8-3992-443c-955e-652096bf9adf")
 		)
 		(pin "3"
-			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe47520")
+			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe47521")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "U1")
@@ -2709,6 +2799,12 @@
 			(uuid "fbf04291-d20c-43c8-8c68-c07b2809c404")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "R5")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "R5")
@@ -2789,6 +2885,12 @@
 			(uuid "71d1912b-c408-4856-bd61-b53e2b462633")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "C1")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "C1")
@@ -2869,6 +2971,12 @@
 			(uuid "961a088e-dd64-433f-b3ae-931fadb2a74d")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "C4")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "C4")
@@ -2942,30 +3050,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372166")
+			(uuid "59a991de-8fc8-4dec-9af1-0c9eca372167")
 		)
 		(pin "5"
-			(uuid "8137545a-a99b-4947-8d00-847a20c62595")
+			(uuid "8137545a-a99b-4947-8d00-847a20c62596")
 		)
 		(pin "6"
-			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828b1")
+			(uuid "7f513d87-e2a9-4ed7-9d88-3a68e5d828b2")
 		)
 		(pin "2"
-			(uuid "27bbc392-9298-4504-9ab9-c653b39d99f1")
+			(uuid "27bbc392-9298-4504-9ab9-c653b39d99f2")
 		)
 		(pin "8"
 			(uuid "72670bb9-c1e8-4ecb-9a26-5346f35bb227")
 		)
 		(pin "7"
-			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2d")
+			(uuid "171acc72-20f1-48a9-9fb5-3b2ea349df2e")
 		)
 		(pin "4"
 			(uuid "125ac6b8-3992-443c-955e-652096bf9ae0")
 		)
 		(pin "3"
-			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe47521")
+			(uuid "75a8ccb6-6e3f-422f-b1e6-a8967fe47522")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "U1")
+					(unit 2)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "U1")
@@ -3044,6 +3158,12 @@
 			(uuid "ba68a726-d00c-4608-9975-20e2536246ff")
 		)
 		(instances
+			(project "EEG-headphone-board"
+				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/25241506-5fab-4209-88fa-02426994f1da"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
 			(project "zahra-notch-filter"
 				(path "/e582576c-6f0a-498c-85cd-18012f347549"
 					(reference "#PWR06")
@@ -3057,5 +3177,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
