@@ -1271,6 +1271,135 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -1940,290 +2069,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "R_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R5"
-				(at 2.54 1.2701 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "1k"
-				(at 2.54 -1.2699 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_1_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "R_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R6"
-				(at 2.54 1.2701 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "1k"
-				(at 2.54 -1.2699 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_2_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_2_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+2V5"
 			(power global)
 			(pin_numbers
@@ -2363,7 +2208,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
+		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -2388,7 +2233,7 @@
 					)
 				)
 			)
-			(property "Value" "+3V3"
+			(property "Value" "+3.3V"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2420,7 +2265,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2442,7 +2287,7 @@
 					)
 				)
 			)
-			(symbol "+3V3_0_1"
+			(symbol "+3.3V_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -2480,7 +2325,146 @@
 					)
 				)
 			)
-			(symbol "+3V3_1_1"
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2975,6 +2959,12 @@
 		(uuid "1080c564-2b15-4e90-8bc9-1cdbaf014b05")
 	)
 	(junction
+		(at 102.87 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22c071ed-6916-478a-984c-7ead93434133")
+	)
+	(junction
 		(at 172.72 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3003,12 +2993,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c997ebb-ef3a-4bf2-967e-2cbd8074c207")
-	)
-	(junction
-		(at 102.87 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75445b03-2a9e-4d15-94e3-b1623ced0504")
 	)
 	(junction
 		(at 172.72 127)
@@ -3041,6 +3025,12 @@
 		(uuid "a8e5de2c-cb68-44a7-89e9-45e296b3744b")
 	)
 	(junction
+		(at 109.22 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1f9332c-7c63-4a1e-acd1-61e24f94cad3")
+	)
+	(junction
 		(at 49.53 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3063,12 +3053,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c45ade28-b463-40a8-b54c-04cbeab78d06")
-	)
-	(junction
-		(at 109.22 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e0947939-9a95-40b1-ba90-0830379b0bb2")
 	)
 	(junction
 		(at 36.83 142.24)
@@ -3147,16 +3131,6 @@
 			(type default)
 		)
 		(uuid "0a8b39eb-da2c-432f-933f-45d2ff3f94ad")
-	)
-	(wire
-		(pts
-			(xy 109.22 72.39) (xy 116.84 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a900e9a-7bd2-4da4-93f8-48f56c3aca50")
 	)
 	(wire
 		(pts
@@ -3477,6 +3451,16 @@
 			(type default)
 		)
 		(uuid "38361f02-9d83-484c-8070-61aaf44b98e3")
+	)
+	(wire
+		(pts
+			(xy 102.87 72.39) (xy 109.22 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39f175a4-2ecf-477b-9812-c15a6baf7650")
 	)
 	(wire
 		(pts
@@ -4210,16 +4194,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 72.39) (xy 109.22 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be1f69cd-2a3b-45e7-84af-2a5abcaa015e")
-	)
-	(wire
-		(pts
 			(xy 165.1 96.52) (xy 172.72 96.52)
 		)
 		(stroke
@@ -4317,6 +4291,16 @@
 			(type default)
 		)
 		(uuid "c8fa8f56-54f5-48e2-88b7-2c5224e95910")
+	)
+	(wire
+		(pts
+			(xy 109.22 72.39) (xy 114.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9c68c2d-b250-4209-9230-8f870502090c")
 	)
 	(wire
 		(pts
@@ -4808,6 +4792,16 @@
 		)
 		(uuid "72a32d34-5814-4151-92c7-e8b61dc71e42")
 	)
+	(label "MCU_START"
+		(at 92.71 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72a354ed-cb1b-4368-bf7b-13e72996109f")
+	)
 	(label "IN5N"
 		(at 53.34 105.41 180)
 		(effects
@@ -4837,6 +4831,16 @@
 			(justify right bottom)
 		)
 		(uuid "80ffc370-5676-4a1e-8c86-912140994227")
+	)
+	(label "MCU_SPI_SCK"
+		(at 92.71 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "860965b1-2a2b-40be-8414-49a1f1483d0e")
 	)
 	(label "IN4P"
 		(at 179.07 104.14 0)
@@ -4908,6 +4912,26 @@
 		)
 		(uuid "9f65154c-d7ef-488d-a089-b2910c040a81")
 	)
+	(label "MCU_SPI_MISO"
+		(at 92.71 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6761799-92ad-497f-ac3b-3eb45c208e8a")
+	)
+	(label "MCU_DRDY"
+		(at 92.71 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a89ac292-8300-4061-b133-85ba1a7c92f5")
+	)
 	(label "EEG7_P"
 		(at 148.59 156.21 180)
 		(effects
@@ -4958,15 +4982,25 @@
 		)
 		(uuid "c14c9676-9718-40bb-ad25-3c35ba10d90b")
 	)
-	(label "BIAS_OUT"
-		(at 116.84 72.39 0)
+	(label "MCU_RESET"
+		(at 92.71 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ce83eab4-75c9-44e2-aeff-4cdf86ec2a6b")
+		(uuid "c46651c7-cb49-4dad-bd9c-e951ee9ac7a4")
+	)
+	(label "MCU_SPI_CS"
+		(at 92.71 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c503fdbc-d565-453e-ae60-d4c96b30d113")
 	)
 	(label "EEG6_P"
 		(at 265.43 36.83 180)
@@ -4977,6 +5011,16 @@
 			(justify right bottom)
 		)
 		(uuid "cf1d4ec0-be31-4d84-b029-bc03a54d47f3")
+	)
+	(label "MCU_SPI_MOSI"
+		(at 92.71 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2a6ae09-c652-4933-8095-be0c42123cd1")
 	)
 	(label "EEG4_N"
 		(at 265.43 31.75 180)
@@ -5007,6 +5051,16 @@
 			(justify right bottom)
 		)
 		(uuid "d7a182c3-a75c-4b66-b00b-06faac932e71")
+	)
+	(label "BIAS_OUT"
+		(at 114.3 72.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8a77545-dda0-4a64-a830-d3ed0c876b34")
 	)
 	(label "EEG5_N"
 		(at 148.59 119.38 180)
@@ -5118,174 +5172,6 @@
 		)
 		(uuid "fab06422-939f-41f7-8804-4201863f2aeb")
 	)
-	(global_label "MCU_SPI_MOSI"
-		(shape input)
-		(at 92.71 107.95 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "085fc4cf-0707-4d9e-9db6-e63db903dd96")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3628 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_SPI_MISO"
-		(shape input)
-		(at 92.71 110.49 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1a92da0a-55f4-41a2-b80e-9ddd66d761ff")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3628 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_DRDY"
-		(shape input)
-		(at 92.71 120.65 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2baddf50-db20-44eb-9cb5-e416295c6852")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.6133 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_RESET"
-		(shape input)
-		(at 92.71 135.89 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "877a640e-9a2b-4a49-9a68-2fad44657210")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.4598 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_SPI_CS"
-		(shape input)
-		(at 92.71 113.03 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "91be58b4-f93a-46e9-b6a6-8536bf6686d7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.2461 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_SPI_SCK"
-		(shape input)
-		(at 92.71 105.41 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "98dbe7b0-bde1-464f-8eb7-4a586255048e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.5161 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MCU_START"
-		(shape input)
-		(at 92.71 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e175bc93-ee07-4a43-bc8d-73d0fdefc4c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.218 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "power:GND")
 		(at 55.88 34.29 0)
@@ -5356,12 +5242,6 @@
 			(uuid "422c1990-4065-47c8-9854-1a7ae7a49661")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR046")
@@ -5441,12 +5321,6 @@
 			(uuid "3c8cfc3e-92f8-40a0-842f-d54ce3945094")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR034")
@@ -5526,12 +5400,6 @@
 			(uuid "3f14822d-e4cc-4777-9d61-4673bdd98c10")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R13")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R13")
@@ -5610,15 +5478,87 @@
 			(uuid "2c68f4f8-c5de-4b80-b34d-b1bf57dcd2e8")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR044")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 106.68 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a356f66-6eb6-4164-93f9-f3d82d402e07")
+		(property "Reference" "#PWR016"
+			(at 106.68 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2.5V"
+			(at 106.68 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 106.68 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0275ab6f-63e4-49d6-8a35-5742457471d0")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR044")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5695,12 +5635,6 @@
 			(uuid "34baa9f6-dc94-4e25-be4a-789f6dfbda94")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R20")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R20")
@@ -5780,12 +5714,6 @@
 			(uuid "281e18ed-209e-4f10-bb7b-19b949bbcd49")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C7")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C7")
@@ -5865,12 +5793,6 @@
 			(uuid "f39d92c6-2d0a-46ac-b0bf-55d476249e91")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C8")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C8")
@@ -5950,12 +5872,6 @@
 			(uuid "087b0b90-528d-4be4-8f5d-5afb6fbaf23d")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR033")
@@ -5965,7 +5881,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
 		(lib_id "Device:R")
 		(at 161.29 73.66 90)
 		(unit 1)
@@ -5977,28 +5892,26 @@
 		(dnp no)
 		(uuid "10420e6b-f0c2-47b6-89f2-ac43b658b926")
 		(property "Reference" "R5"
-			(at 160.0199 71.12 0)
+			(at 161.29 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 162.5599 71.12 0)
+		(property "Value" "4.7k"
+			(at 161.29 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 161.29 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -6038,16 +5951,6 @@
 			(uuid "6eec0061-c627-4f98-b9bd-8b57a2d3a133")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R5")
-					(unit 1)
-				)
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R5")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R5")
@@ -6127,12 +6030,6 @@
 			(uuid "1813af35-e222-44f3-b9d3-1a967ee5a583")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R14")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R14")
@@ -6221,12 +6118,6 @@
 			(uuid "1aecf232-e863-41f1-91fd-99d6e8dfe093")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J9")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J9")
@@ -6308,12 +6199,6 @@
 			(uuid "cc2c6cf9-ea72-47ca-a433-28dbe078d85f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C15")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C15")
@@ -6392,12 +6277,6 @@
 			(uuid "2e659452-676d-4cdd-b4b9-711deb9bb4a2")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG04")
@@ -6477,12 +6356,6 @@
 			(uuid "a9844832-1d8d-4e8f-9653-dad587c13db6")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C4")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C4")
@@ -6492,8 +6365,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 44.45 34.29 180)
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 119.38 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6502,30 +6375,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "24378fe4-e7b0-46e6-996d-903c6b379f6d")
-		(property "Reference" "#PWR067"
-			(at 44.45 30.48 0)
-			(hide yes)
+		(uuid "1ef47e5a-8448-4056-8196-9e7ca89640e7")
+		(property "Reference" "J10"
+			(at 121.92 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 44.45 39.37 0)
+		(property "Value" "Conn_01x01"
+			(at 121.92 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 34.29 0)
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6536,7 +6410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 34.29 0)
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6546,8 +6420,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 44.45 34.29 0)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6558,12 +6432,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3c5a3fc-6964-409b-9ec5-b55bac3d7ec9")
+			(uuid "05b57f2a-883f-41a3-bb21-e18f292ba6d6")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR067")
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -6639,15 +6513,87 @@
 			(uuid "07d4f5c1-cd29-4194-9b14-2064891c4956")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG03")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 161.29 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "254a92be-c1c2-47da-9f79-c47f479a9fb7")
+		(property "Reference" "#PWR024"
+			(at 161.29 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 161.29 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 161.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd4c197b-2188-478d-9491-133a1960b942")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#FLG03")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6727,93 +6673,9 @@
 			(uuid "9c2deeba-119e-447e-8376-0f65dd8ff658")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C11")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 118.11 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2a66a222-916e-4596-8c96-c1f2fe5ee1e0")
-		(property "Reference" "#PWR060"
-			(at 118.11 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 118.11 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 118.11 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a6d8cab-d663-42ad-820e-47efe1ecf55d")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -6890,12 +6752,6 @@
 			(uuid "72766548-339b-4991-a48a-843ec6aef878")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR014")
@@ -6975,12 +6831,6 @@
 			(uuid "0ade6706-3b67-445f-b64f-392c237d753f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R19")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R19")
@@ -7060,12 +6910,6 @@
 			(uuid "8e9112a0-2c10-4023-a92f-4d549835ca79")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R18")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R18")
@@ -7144,15 +6988,88 @@
 			(uuid "94c95092-e91b-43a9-b49f-984d3b603461")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR020")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 198.12 33.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3286c27f-a9b1-4733-8fa9-a94c91de8971")
+		(property "Reference" "#PWR035"
+			(at 201.93 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 194.31 33.0199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 198.12 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13f770c0-a163-4d08-ba93-3c3d3119bfa4")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR020")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -7231,12 +7148,6 @@
 			(uuid "3de87e8b-c561-4905-bd51-ba0308156912")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C21")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C21")
@@ -7319,12 +7230,6 @@
 			(uuid "6463b713-362f-4a15-b780-e4a0038515f5")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J1")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J1")
@@ -7407,12 +7312,6 @@
 			(uuid "6665702e-beb7-4c4e-859f-391c8601cb05")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J6")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J6")
@@ -7494,12 +7393,6 @@
 			(uuid "28cab007-0e09-4fde-b1d2-d9069ca03195")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C20")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C20")
@@ -7578,12 +7471,6 @@
 			(uuid "81ff8105-a7d4-4bf2-9983-91bf2eab2744")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR025")
@@ -7853,12 +7740,6 @@
 			(uuid "fe7e64a2-60ba-4499-9eab-c8127c6bca80")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "U1")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "U1")
@@ -7940,12 +7821,6 @@
 			(uuid "8553e3c6-aa47-4fad-86fe-8af5b41df3d5")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C18")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C18")
@@ -8025,12 +7900,6 @@
 			(uuid "68215d6f-4454-434d-9484-139d3d69c120")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R2")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R2")
@@ -8113,12 +7982,6 @@
 			(uuid "a36b89aa-2cac-4b26-9c7d-4b8d3bd5abb3")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C12")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C12")
@@ -8201,12 +8064,6 @@
 			(uuid "c86c1c0f-d123-40df-9e85-be24e40c8c5c")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C9")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C9")
@@ -8286,12 +8143,6 @@
 			(uuid "811c2e7f-637b-4b23-8fa3-3efe44d59eae")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR013")
@@ -8371,12 +8222,6 @@
 			(uuid "89c80cfd-29ae-41a7-b42e-777fea8ec4e6")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R10")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R10")
@@ -8459,12 +8304,6 @@
 			(uuid "df3a9383-45e2-476e-80b8-e957b571e1a7")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J3")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J3")
@@ -8547,12 +8386,6 @@
 			(uuid "0a969833-4b36-42ef-8918-06b0f1244099")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J7")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J7")
@@ -8635,12 +8468,6 @@
 			(uuid "d97f9a26-0e16-4479-8af6-3a911ec31759")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J2")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J2")
@@ -8719,12 +8546,6 @@
 			(uuid "43de9825-d7f3-4575-82a1-a70c6995b306")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR038")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR038")
@@ -8804,12 +8625,6 @@
 			(uuid "86570a9f-2345-4aba-9b90-f48f346b5737")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R23")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R23")
@@ -8888,12 +8703,6 @@
 			(uuid "dd1a7db6-ea24-488f-ba0d-2a5b501e5649")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR040")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR040")
@@ -8973,12 +8782,6 @@
 			(uuid "4983278f-429f-456d-a8ee-36b4fb42db96")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR012")
@@ -9057,15 +8860,87 @@
 			(uuid "ee2a800d-52bc-41cc-84f7-0702f8a7126a")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR023")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 76.2 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67430de2-eb6f-46cb-bbe8-ab4afdf56ebb")
+		(property "Reference" "#PWR06"
+			(at 76.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 76.2 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f36e2cd5-005c-49e2-bfe9-d3adf83630a8")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR023")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -9141,12 +9016,6 @@
 			(uuid "4c05101c-4162-4871-9b2f-03f9ff959d2d")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR05")
@@ -9226,12 +9095,6 @@
 			(uuid "dec44405-878f-47f3-823d-9ee49db17e4f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R8")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R8")
@@ -9311,15 +9174,87 @@
 			(uuid "bdf6ad08-3388-4462-918c-634aa91f27cb")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C1")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 90.17 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e1ab2d7-9a1c-455b-a928-5dc0a17d3ac2")
+		(property "Reference" "#PWR039"
+			(at 90.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2.5V"
+			(at 90.17 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 90.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f48286e3-38fe-4a28-af84-bd6890e06b83")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "C1")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -9395,15 +9330,87 @@
 			(uuid "ae07ead6-505b-4dc5-9e50-5de1f2e4e2ae")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR027")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 172.72 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74ede5cb-9ca6-41eb-9ea7-cfd9a056ee27")
+		(property "Reference" "#PWR026"
+			(at 172.72 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 172.72 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 172.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12049c6a-22c4-4c3b-863b-0ef5a907cf53")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9479,12 +9486,6 @@
 			(uuid "56661889-a0b2-43d7-9af2-d1e9d696167a")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR043")
@@ -9564,12 +9565,6 @@
 			(uuid "2a895cb9-28c6-4dcf-a1d2-5b2316e0855a")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR07")
@@ -9649,12 +9644,6 @@
 			(uuid "7a40bfac-c3c6-4ac9-bfd8-6057d2a36091")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R3")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R3")
@@ -9734,12 +9723,6 @@
 			(uuid "8baa3fe2-64f7-4d3a-92a1-a2b67ae5bba2")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C25")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C25")
@@ -9819,12 +9802,6 @@
 			(uuid "4fbb45c8-aadb-435e-a820-ac5362f96b91")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R7")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R7")
@@ -9904,12 +9881,6 @@
 			(uuid "d11ab9bc-135b-4c20-91af-26b0ae4ac820")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R1")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R1")
@@ -9992,12 +9963,6 @@
 			(uuid "ffcc8d50-4900-40eb-8328-74e4ec910984")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J8")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J8")
@@ -10077,12 +10042,6 @@
 			(uuid "f3646175-4769-409d-af5c-54c5cb9fddf4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR030")
@@ -10161,12 +10120,6 @@
 			(uuid "3f7d41dc-70cd-4b6e-8d56-6ee6d2b9bfd1")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG02")
@@ -10249,93 +10202,9 @@
 			(uuid "2af6b419-e380-40f1-8e75-30239b9e8feb")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "J4")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 106.68 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f340e3a-3fe6-401a-acb1-d5d339219acc")
-		(property "Reference" "#PWR059"
-			(at 106.68 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 106.68 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 106.68 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a6d8cab-d663-42ad-820e-47efe1ecf55d")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -10411,12 +10280,6 @@
 			(uuid "dce01a0c-c634-483a-b60f-b1780905dfca")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR01")
@@ -10496,12 +10359,6 @@
 			(uuid "55d99480-f1ff-4e13-8283-3eeec3751b44")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR037")
@@ -10581,12 +10438,6 @@
 			(uuid "81bd1fc8-8faf-4699-a61d-372a029a80d4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R15")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R15")
@@ -10666,12 +10517,6 @@
 			(uuid "7495eac7-5c94-4768-afc5-a2a8ac1a842f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR010")
@@ -10750,12 +10595,6 @@
 			(uuid "70466241-0b3f-4c2b-a826-a3b621a19e57")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR045")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR045")
@@ -10834,12 +10673,6 @@
 			(uuid "75ad4812-e867-4174-8243-2e005c33b2f4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR019")
@@ -10849,8 +10682,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 172.72 25.4 0)
+		(lib_id "power:+5V")
+		(at 78.74 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10859,9 +10692,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a53299cb-ab99-4489-bd82-ddec99c62268")
-		(property "Reference" "#PWR062"
-			(at 172.72 29.21 0)
+		(uuid "a2c74074-256b-4ce6-a1a9-1dc18f7468fe")
+		(property "Reference" "#PWR022"
+			(at 78.74 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10871,8 +10704,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 172.72 20.32 0)
+		(property "Value" "+2.5V"
+			(at 78.74 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10882,7 +10715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 25.4 0)
+			(at 78.74 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10893,7 +10726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 25.4 0)
+			(at 78.74 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10903,8 +10736,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 172.72 25.4 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 78.74 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10915,12 +10748,91 @@
 			)
 		)
 		(pin "1"
-			(uuid "d269c389-c590-4403-a259-1164217bbcd9")
+			(uuid "524e65e5-708f-45a1-96e6-1ec37bf69ceb")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR062")
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 124.46 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9ea0c5a-19e6-4ce1-ba62-d1b44bc5b5ae")
+		(property "Reference" "#PWR09"
+			(at 120.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 128.27 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 124.46 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18c1cb39-ba89-4c63-b963-f8f40ae594a3")
+		)
+		(instances
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10997,93 +10909,9 @@
 			(uuid "347d3016-fd4b-46bd-a04f-d953453de732")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R16")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac4cf340-a11e-4b71-90ed-ace0a8203f8f")
-		(property "Reference" "#PWR065"
-			(at 124.46 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 124.46 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d269c389-c590-4403-a259-1164217bbcd9")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -11163,12 +10991,6 @@
 			(uuid "a5c65e90-74b6-4f1a-94af-b1fe70c95172")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C13")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C13")
@@ -11248,12 +11070,6 @@
 			(uuid "8971d537-cec4-4ba2-a701-bd138ebb01c6")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C3")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C3")
@@ -11336,12 +11152,6 @@
 			(uuid "7ed2cb23-ba92-4229-ad44-032918c4f5d0")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C24")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C24")
@@ -11421,12 +11231,6 @@
 			(uuid "5dfc2533-2765-4c18-982b-5bc3cd83f836")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R9")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R9")
@@ -11506,15 +11310,88 @@
 			(uuid "d3e313a6-7cc9-4ccf-8fe2-2f25699a862f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C23")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 104.14 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6e61567-577b-465d-8d34-62b586002b00")
+		(property "Reference" "#PWR08"
+			(at 100.33 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 107.95 130.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 104.14 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7943173-2ec6-40c0-bda0-b5ecd175fb71")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "C23")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -11590,93 +11467,9 @@
 			(uuid "16202dd8-5f24-41eb-bfc2-6fb24fc138dc")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 104.14 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b83b76ef-4761-4d76-9f22-a5dd9433b7f7")
-		(property "Reference" "#PWR064"
-			(at 104.14 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 104.14 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 104.14 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d269c389-c590-4403-a259-1164217bbcd9")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -11753,93 +11546,9 @@
 			(uuid "46bd3bdf-54bc-4ed4-bcad-9c11f48b8d26")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 90.17 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c4dbe464-491c-44ad-9874-31eda2531363")
-		(property "Reference" "#PWR058"
-			(at 90.17 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 90.17 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 90.17 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a6d8cab-d663-42ad-820e-47efe1ecf55d")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -11916,15 +11625,87 @@
 			(uuid "d2bd57a7-dc1b-4306-b396-4c615c7e5a5b")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR032")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 67.31 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8ed522f-4052-4d81-990d-f62b552d9c87")
+		(property "Reference" "#PWR041"
+			(at 67.31 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2.5V"
+			(at 67.31 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 67.31 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6437527d-5755-4b77-b9c3-6b9515f95b03")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR032")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -12000,12 +11781,6 @@
 			(uuid "96ca76f0-97e6-4917-a946-7c29fd8731f2")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR011")
@@ -12085,93 +11860,9 @@
 			(uuid "9cdbff8d-b9d8-42e2-b5f5-ba6888c8cfbd")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R21")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 67.31 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd93c0ff-4f23-4354-80a3-6f55357356fd")
-		(property "Reference" "#PWR022"
-			(at 67.31 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 67.31 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 67.31 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a6d8cab-d663-42ad-820e-47efe1ecf55d")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12248,12 +11939,6 @@
 			(uuid "8974394b-d1af-444d-8cc0-fa44916fd20e")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR031")
@@ -12333,12 +12018,6 @@
 			(uuid "f89c236e-3e74-4337-82e2-9efe0b793b50")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R17")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R17")
@@ -12418,12 +12097,6 @@
 			(uuid "174cb4f6-7b3f-4b4f-85c8-2c9f866dbcb4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR029")
@@ -12503,15 +12176,87 @@
 			(uuid "edcac451-e706-42b2-9af4-4b7315235f85")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR028")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 44.45 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5f5d3e2-4e4c-4cee-9a45-a7048f18aa54")
+		(property "Reference" "#PWR042"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 44.45 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 44.45 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7707acd3-b27f-4c60-a0db-b06d24c58867")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "#PWR028")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -12587,12 +12332,6 @@
 			(uuid "4b33c550-36f7-4da4-8209-8ae8814f3d8f")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR021")
@@ -12672,93 +12411,9 @@
 			(uuid "320e3667-9572-48de-b887-ab2747101f4d")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R22")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 76.2 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dcfe387b-52db-4453-a8c8-bbd412cd199a")
-		(property "Reference" "#PWR063"
-			(at 76.2 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 76.2 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 76.2 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d269c389-c590-4403-a259-1164217bbcd9")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -12834,93 +12489,9 @@
 			(uuid "4d4d433d-72c3-4ce8-8334-cea6bc7463af")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 161.29 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dee80b26-c006-4f1e-a34d-a8655524252f")
-		(property "Reference" "#PWR061"
-			(at 161.29 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 161.29 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 161.29 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d269c389-c590-4403-a259-1164217bbcd9")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -12997,12 +12568,6 @@
 			(uuid "cfcfc589-ffc9-4df2-948e-40fca9035260")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C6")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C6")
@@ -13081,12 +12646,6 @@
 			(uuid "e81cdd02-a987-41dc-a9da-2edf55809fbe")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR03")
@@ -13166,12 +12725,6 @@
 			(uuid "63186a4b-5771-47c4-8823-c06949b54618")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R11")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R11")
@@ -13253,12 +12806,6 @@
 			(uuid "a8689a6a-443e-4cc6-b695-e88bc247d469")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C16")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C16")
@@ -13340,12 +12887,6 @@
 			(uuid "493148cf-a8ae-4446-86b5-b09a1da40fa4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C14")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C14")
@@ -13425,12 +12966,6 @@
 			(uuid "6caba03a-02fa-4bc9-bb70-89cc56d70de0")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R12")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R12")
@@ -13440,7 +12975,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_2")
 		(lib_id "Device:R")
 		(at 161.29 81.28 90)
 		(unit 1)
@@ -13452,28 +12986,26 @@
 		(dnp no)
 		(uuid "ec24f2a6-0e12-49ef-a8c3-b61279034fab")
 		(property "Reference" "R6"
-			(at 160.0199 78.74 0)
+			(at 161.29 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 162.5599 78.74 0)
+		(property "Value" "4.7k"
+			(at 161.29 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 161.29 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -13513,16 +13045,6 @@
 			(uuid "c72fde93-cc10-42cc-999d-db689585c951")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/8e17a083-1f97-4ad8-82c8-2fa044debb36"
-					(reference "R6")
-					(unit 1)
-				)
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R6")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R6")
@@ -13604,12 +13126,6 @@
 			(uuid "9fcdf3f5-ceb5-4cd9-b3c1-f54740325b63")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C19")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C19")
@@ -13689,172 +13205,9 @@
 			(uuid "d0464b80-d565-4e29-a440-f576f5df2523")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C2")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 78.74 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eeaf86a7-aacf-444d-a3bb-fa99384dc511")
-		(property "Reference" "#PWR057"
-			(at 78.74 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 78.74 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 78.74 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a6d8cab-d663-42ad-820e-47efe1ecf55d")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 198.12 33.02 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5efe6d9-adeb-48b2-81a9-33d6b0eff475")
-		(property "Reference" "#PWR066"
-			(at 201.93 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 194.31 33.0199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 198.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac14bec7-a344-432a-a33b-a88859a2d3c6")
-		)
-		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -13931,12 +13284,6 @@
 			(uuid "ae4eaad1-7249-45db-a33e-51976d997410")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR015")
@@ -14018,12 +13365,6 @@
 			(uuid "096b068c-c0f0-47b6-ba95-f72597904153")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C17")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C17")
@@ -14106,12 +13447,6 @@
 			(uuid "266e584a-0293-496f-b507-4bf46936d485")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C10")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C10")
@@ -14193,12 +13528,6 @@
 			(uuid "46219b0c-20ae-4029-94d2-616e9ede90e5")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C22")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C22")
@@ -14278,12 +13607,6 @@
 			(uuid "fcb45536-75ea-4fe4-9649-1c73450ce1e5")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "C5")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "C5")
@@ -14362,12 +13685,6 @@
 			(uuid "c5229178-b9ca-4728-8147-02f0ca2b5927")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#PWR018")
@@ -14447,12 +13764,6 @@
 			(uuid "f3bff34c-52ef-4f44-bd90-b9a22e0247a4")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "R4")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "R4")
@@ -14531,12 +13842,6 @@
 			(uuid "bc8f2ac7-fd6b-4bc4-9e1d-07d630b8f584")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "#FLG01")
@@ -14619,15 +13924,87 @@
 			(uuid "a60485a4-aa26-4d0f-9bf3-3e55d3afec8c")
 		)
 		(instances
-			(project "EEG-headphone-board"
-				(path "/1b8c473c-2eb5-4493-b028-877354026ab8/bf27e064-04f8-4b4f-b7cb-bfce3dd7e778"
+			(project "Navya-part"
+				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
 					(reference "J5")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 118.11 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa8d440c-22b1-44b6-85b9-df413a5f3ed2")
+		(property "Reference" "#PWR017"
+			(at 118.11 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2.5V"
+			(at 118.11 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 118.11 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f444b80-064a-4952-b50c-f142a2174e8b")
+		)
+		(instances
 			(project "Navya-part"
 				(path "/2411fad1-d6b3-49f8-8e2e-21d753eda8ee"
-					(reference "J5")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -14638,4 +14015,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
