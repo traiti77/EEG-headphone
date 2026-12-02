@@ -7837,7 +7837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_NKK_NR01"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 161.29 45.72 0)
 			(hide yes)
 			(show_name no)
