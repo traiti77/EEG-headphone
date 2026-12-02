@@ -5797,7 +5797,7 @@
 			)
 		)
 	)
-	(global_label "MSU_START"
+	(global_label "MCU_START"
 		(shape input)
 		(at 134.62 134.62 0)
 		(fields_autoplaced yes)
@@ -5809,7 +5809,7 @@
 		)
 		(uuid "71cc9da4-f5c2-4fe0-a261-ff0dc9c9bdaa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.0675 134.62 0)
+			(at 148.128 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
