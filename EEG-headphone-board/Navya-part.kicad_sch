@@ -9948,7 +9948,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb887c8a-0813-4369-91c6-469ceeed781d")
+			(uuid "cb887c8a-0813-4369-91c6-469ceeed781e")
 		)
 		(instances
 			(project "EEG-headphone-board"
