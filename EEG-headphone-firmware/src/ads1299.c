@@ -37,7 +37,6 @@ static uint8_t transfer(uint8_t tx)
 {
     uint8_t rx;
     spi_write_read_blocking(ADS_SPI, &tx, &rx, 1);
-    // Leave time for the command decoder between register bytes.
     sleep_us(5);
     return rx;
 }
@@ -53,7 +52,7 @@ static uint8_t read_reg(uint8_t reg)
 {
     select_ads();
     transfer(CMD_RREG | reg);
-    transfer(0);  // one register
+    transfer(0);
     uint8_t value = transfer(0);
     deselect_ads();
     return value;
@@ -80,7 +79,6 @@ static bool write_reg(ads_device_t *adc, uint8_t reg, uint8_t value,
 
 void ads_init_pins(void)
 {
-    // Only called once the serial command requests an ADC test.
     output(ADS_CS, true);
     output(ADS_RESET, true);
     gpio_init(ADS_DRDY);
@@ -105,7 +103,7 @@ bool ads_configure(ads_device_t *adc, ads_mode_t mode)
     gpio_put(ADS_RESET, true);
     sleep_ms(10);
 
-    // Reset puts the ADC back into continuous read mode.
+    // Stop streaming before changing any registers
     command(CMD_SDATAC);
     command(CMD_STOP);
 
@@ -114,8 +112,7 @@ bool ads_configure(ads_device_t *adc, ads_mode_t mode)
     if (!adc->channels)
         return false;
 
-    // 250 samples/sec; internal reference on; bias amp and lead-off off.
-    // CONFIG3 bit 0 is read-only, so don't use it in the comparison.
+    // Set the sample rate to 250 Hz and turn on the internal reference
     if (!write_reg(adc, REG_CONFIG1, 0x96, 0xff) ||
         !write_reg(adc, REG_CONFIG2, mode == ADS_TEST_SIGNAL ? 0xd0 : 0xc0, 0xff) ||
         !write_reg(adc, REG_CONFIG3, 0xe8, 0xfe) ||
@@ -128,10 +125,10 @@ bool ads_configure(ads_device_t *adc, ads_mode_t mode)
         return false;
     sleep_ms(150);
 
+    // Choose the input for each channel
     uint8_t mux = mode == ADS_TEST_SIGNAL ? 5u :
                   mode == ADS_INPUT_SHORTED ? 1u : 0u;
     for (unsigned ch = 0; ch < adc->channels; ++ch) {
-        // PGA gain 24, SRB2 disconnected, mux set by the test mode.
         if (!write_reg(adc, REG_CH1SET + ch, 0x60 | mux, 0xff))
             return false;
     }
@@ -140,7 +137,7 @@ bool ads_configure(ads_device_t *adc, ads_mode_t mode)
 
 void ads_start(void)
 {
-    // R45 pulls the hardware START pin low. Start over SPI.
+    // START is pulled low on our board, so start through SPI
     command(CMD_START);
     command(CMD_RDATAC);
 }

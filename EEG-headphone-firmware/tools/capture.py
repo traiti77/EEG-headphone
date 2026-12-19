@@ -1,4 +1,3 @@
-"""Save ADS1299 samples from the USB serial port."""
 import argparse
 import csv
 import time

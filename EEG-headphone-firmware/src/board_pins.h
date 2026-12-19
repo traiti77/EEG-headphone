@@ -3,8 +3,7 @@
 
 #include "hardware/spi.h"
 
-// U1 to U9, final PCB. GPIO21 (MSU_START) is not wired to
-// MCU_START; use the SPI START command instead.
+// GPIO numbers from the final PCB
 #define ADS_SPI       spi0
 #define ADS_SPI_HZ    500000u
 #define ADS_RESET     15u

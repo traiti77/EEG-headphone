@@ -76,8 +76,7 @@ static void run_test(ads_mode_t mode)
             break;
         }
 
-        // If the next edge arrived mid-read, don't label that frame as
-        // the previous conversion. The next valid row will show the gap.
+        // Skip this sample if another one came in while reading
         uint64_t ignored;
         if (get_latest(&ignored) != number)
             continue;
@@ -101,8 +100,7 @@ int main(void)
 {
     stdio_init_all();
 
-    // At boot, leave the ADC GPIO alone. This makes USB bring-up possible
-    // even if the ADC isn't populated or the SPI nets aren't connected.
+    // Wait for USB before trying to read from the ADS
     for (;;) {
         while (!stdio_usb_connected())
             sleep_ms(50);
