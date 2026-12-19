@@ -1,7 +1,7 @@
 #ifndef _BOARDS_EEG_HEADPHONE_H
 #define _BOARDS_EEG_HEADPHONE_H
 
-// U1 on the PCB is an RP2354A with 2 MB stacked flash.
+// U1 on the PCB is RP2354A with 2 MB stacked flash
 pico_board_cmake_set(PICO_PLATFORM, rp2350)
 #define PICO_RP2350A 1
 #define PICO_BOOT_STAGE2_CHOOSE_W25Q080 1
